@@ -9,9 +9,9 @@ Use the actual theme implementation and the supplied research material. Preserve
 
 ## Find the theme and its public API
 
-Locate the theme in the supplied repository, an existing local checkout, or `node_modules/slidev-theme-nn-slides/`. If only a GitHub URL is supplied, clone it to a local directory or install the package following its README; use a supplied tag or commit. Resolve relative paths against that located theme, not the skill's global installation directory.
+Locate the theme in the supplied repository, an existing local checkout, or `node_modules/slidev-theme-nn-slides/`. If only a GitHub URL is supplied, clone it to a local directory or install the package following its USAGE.md; use a supplied tag or commit. Resolve relative paths against that located theme, not the skill's global installation directory.
 
-Read `README.md` for installation and commands, then `DESIGN.md` for scientific narrative, semantic colors, layout selection and props/slots. Read only the relevant files in `layouts/` and `components/` when implementing or checking an API. The theme's Tokens and design document are authoritative; do not duplicate a private copy of their full parameter tables in this skill or the new deck.
+Read `README.md` for an overview, `USAGE.md` for installation and commands, then `DESIGN.md` for scientific narrative, semantic colors, layout selection and props/slots. Read only the relevant files in `layouts/` and `components/` when implementing or checking an API. The theme's Tokens and design document are authoritative; do not duplicate a private copy of their full parameter tables in this skill or the new deck.
 
 `example.md` is one runnable demonstration. `examples/` contains presentation-owned toy figures and a small diagram component; these are examples to adapt, not fixed research assets or evidence. No original prompts, reference screenshots, historical reports or previous conversation are needed.
 
@@ -37,7 +37,7 @@ Adjust a specific page with local CSS. Use the actual Token names for presentati
 
 ## Render and deliver
 
-Check Node and pnpm availability, install declared dependencies, and install Chromium when needed. Use the README commands appropriate to a theme checkout or consumer presentation. Run HTML build, render PNG and export PDF; the generic browser checker can be run against the new deck and discovers pages without fixed titles or page numbers.
+Check Node and pnpm availability, install declared dependencies, and install Chromium when needed. Use the USAGE.md commands appropriate to a theme checkout or consumer presentation. Run HTML build, render PNG and export PDF; the generic browser checker can be run against the new deck and discovers pages without fixed titles or page numbers.
 
 Inspect the rendered slides, especially long titles, math, scientific labels, figure proportions, references, page-local navigation, missing metadata, Chinese fallback fonts and portrait cropping. Compare against supplied references when present. If pixels need adjustment, change the relevant local style or shared Token and rerender the affected output. Slidev PNG export clears its target directory, so use a separate directory for partial exports.
 

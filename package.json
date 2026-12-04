@@ -18,7 +18,8 @@
     "skills",
     "README.md",
     "DESIGN.md",
-    "AGENTS.md"
+    "AGENTS.md",
+    "USAGE.md"
   ],
   "engines": {
     "node": ">=22.12.0",
