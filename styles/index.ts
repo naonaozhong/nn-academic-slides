@@ -1,3 +1,10 @@
-// inherit from base layouts, remove it to get full customizations
 import '@slidev/client/styles/layouts-base.css'
-import './layout.css'
+import '@fontsource/stix-two-text/latin-400.css'
+import '@fontsource/stix-two-text/latin-600.css'
+import '@fontsource/stix-two-text/latin-700.css'
+import './tokens.css'
+import './academic.css'
+import './math.css'
+import './results.css'
+import './diagram.css'
+import './bookends.css'

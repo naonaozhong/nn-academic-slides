@@ -1,0 +1,16 @@
+.nn-diagram-node { background: var(--nn-diagram-blue); border-radius: var(--nn-node-radius); padding: var(--nn-node-padding); text-align: center; min-width: 0; }
+.nn-node-blue { background: var(--nn-diagram-blue); }
+.nn-node-gold { background: var(--nn-diagram-gold); }
+.nn-node-lavender { background: var(--nn-diagram-lavender); }
+.nn-node-green { background: var(--nn-diagram-green); }
+.nn-node-title { color: var(--nn-navy); font-size: var(--nn-node-title-size); font-weight: 700; line-height: 1.15; margin: 0; }
+.nn-node-body { margin-top: var(--nn-node-content-gap); color: var(--nn-black); font-size: var(--nn-node-formula-size); }
+.nn-node-description { color: var(--nn-black); font-size: var(--nn-node-description-size); line-height: 1.2; margin: var(--nn-node-content-gap) 0 0; }
+.nn-node-illustration { height: var(--nn-node-illustration-height); margin-bottom: var(--nn-node-content-gap); display: flex; align-items: center; justify-content: center; }
+.nn-node-illustration svg { height: 100%; max-width: 100%; }
+.nn-subsection-heading { display: flex; gap: var(--nn-subsection-marker-gap); align-items: baseline; color: var(--nn-navy); font-size: var(--nn-subsection-title-size); font-weight: 700; line-height: 1.1; margin: 0 0 var(--nn-subsection-gap); }
+.nn-subsection-heading.has-marker::before { content: ''; width: var(--nn-subsection-marker-size); height: var(--nn-subsection-marker-size); flex-shrink: 0; background: var(--nn-gold); }
+.nn-diagram-primary { fill: none; stroke: var(--nn-gold); stroke-width: var(--nn-arrow-width); }
+.nn-diagram-secondary { fill: none; stroke: var(--nn-secondary-text); stroke-width: var(--nn-arrow-width); }
+.nn-diagram-hypothesis { stroke-dasharray: var(--nn-arrow-dash); }
+.nn-diagram-label { font-family: var(--nn-font-figure); font-size: var(--nn-connection-label-size); fill: var(--nn-secondary-text); }

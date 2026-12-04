@@ -1,0 +1,71 @@
+.nn-slide {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-rows: var(--nn-header-height) minmax(0, 1fr) var(--nn-footer-height);
+  width: 100%;
+  height: 100%;
+  padding: var(--nn-page-padding-top) var(--nn-page-padding-x) var(--nn-footer-bottom);
+  color: var(--nn-black);
+  font-family: var(--nn-font-serif);
+  font-size: var(--nn-body-size);
+  line-height: var(--nn-body-line-height);
+  text-align: left;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.nn-background { position: absolute; inset: 0; z-index: -1; background: var(--nn-background); pointer-events: none; }
+.nn-background::before {
+  content: ''; position: absolute; inset: 0;
+  background: url('../assets/geometric-background.jpg') center / cover;
+  opacity: var(--nn-texture-opacity);
+  mask-image: radial-gradient(ellipse at 38% 38%, #0003 20%, #000 95%);
+}
+.nn-header { display: flex; gap: var(--nn-title-logo-gap); align-items: center; justify-content: space-between; border-bottom: var(--nn-header-rule-width) solid var(--nn-gold); padding-bottom: var(--nn-header-padding-bottom); min-width: 0; }
+.nn-header h1 { margin: 0; padding: 0; color: var(--nn-navy); font-family: var(--nn-font-serif); font-size: var(--nn-title-size); font-weight: 700; line-height: var(--nn-title-line-height); letter-spacing: var(--nn-title-letter-spacing); text-wrap: balance; }
+.nn-logo { width: var(--nn-logo-size); height: var(--nn-logo-size); flex: 0 0 var(--nn-logo-size); object-fit: contain; mix-blend-mode: multiply; }
+.nn-content { min-height: 0; min-width: 0; padding-top: var(--nn-content-padding-top); padding-bottom: var(--nn-content-padding-bottom); }
+.nn-prose p { margin: 0 0 var(--nn-paragraph-gap); line-height: inherit; }
+.nn-prose p:last-child { margin-bottom: 0; }
+.nn-prose h2 { color: var(--nn-gold); font-size: var(--nn-subtitle-size); font-weight: 700; line-height: var(--nn-heading-line-height); margin: 0 0 var(--nn-subtitle-gap); }
+.nn-prose h3 { color: var(--nn-gold); font-size: inherit; font-weight: 700; margin: 0 0 var(--nn-minor-heading-gap); line-height: inherit; }
+.nn-prose strong { font-weight: 700; }
+.nn-prose .nn-emphasis { color: var(--nn-emphasis-red); font-weight: 700; }
+.nn-prose ul { margin: 0; padding-left: var(--nn-list-indent); list-style-type: disc; }
+.nn-prose li { padding-left: 0; margin: 0 0 var(--nn-list-gap); line-height: inherit; }
+.nn-prose li::marker { color: var(--nn-gold); }
+.nn-key-statement { color: var(--nn-statement-blue); font-size: var(--nn-statement-size); font-weight: 700; margin: 0 0 var(--nn-paragraph-gap); line-height: var(--nn-statement-line-height); }
+.nn-definition { background: var(--nn-definition-fill); border-radius: var(--nn-definition-radius); padding: var(--nn-definition-padding); margin-top: var(--nn-definition-gap); }
+.nn-definition strong { color: var(--nn-statement-blue); }
+.nn-definition p { margin: 0; }
+.nn-columns { display: grid; gap: var(--nn-column-gap); height: 100%; min-width: 0; }
+.nn-columns > * { min-width: 0; min-height: 0; }
+.nn-columns .nn-prose { font-size: var(--nn-body-compact-size); line-height: var(--nn-body-compact-line-height); --nn-paragraph-gap: var(--nn-paragraph-compact-gap); --nn-list-gap: var(--nn-list-compact-gap); }
+.nn-columns .nn-prose h2 { font-size: var(--nn-subtitle-compact-size); margin-bottom: var(--nn-subtitle-compact-gap); }
+.nn-columns .nn-prose h3 { margin-top: var(--nn-minor-heading-inset); margin-bottom: var(--nn-minor-heading-compact-gap); }
+.nn-columns .nn-definition { margin-top: var(--nn-definition-compact-gap); padding: var(--nn-definition-compact-padding); }
+.nn-figure-column { display: flex; flex-direction: column; justify-content: space-between; gap: var(--nn-figure-gap); padding-left: var(--nn-column-gap); }
+.nn-columns.has-divider .nn-figure-column { border-left: var(--nn-column-rule-width) solid var(--nn-column-divider); }
+.nn-scientific-figure { margin: 0; min-width: 0; }
+.nn-figure-panels { display: grid; grid-template-columns: repeat(var(--nn-panel-columns, 1), minmax(0, 1fr)); gap: var(--nn-figure-gap); align-items: start; }
+.nn-figure-panel { position: relative; min-width: 0; }
+.nn-figure-panel a { display: block; border: 0; }
+.nn-figure-panel img { display: block; width: 100%; height: auto; object-fit: contain; }
+.nn-panel-label { position: absolute; left: 0; top: 0; font: 700 var(--nn-panel-label-size) var(--nn-font-figure); color: var(--nn-navy); }
+.nn-scientific-figure figcaption { color: var(--nn-secondary-text); font: var(--nn-caption-size)/var(--nn-caption-line-height) var(--nn-font-serif); margin-top: var(--nn-caption-gap); }
+.nn-figure-source { display: block; }
+.nn-citation, .nn-citation a { color: var(--nn-secondary-text); font-size: var(--nn-citation-size); font-weight: 400; font-style: normal; text-decoration: none; border: 0; }
+.nn-citation a:hover, .nn-figure-source a:hover { text-decoration: underline; }
+.nn-footer { border-top: var(--nn-footer-rule-width) solid var(--nn-divider); display: flex; align-items: end; justify-content: space-between; gap: var(--nn-title-logo-gap); padding: 0 var(--nn-footer-text-inset-end) 0 var(--nn-footer-text-inset-start); font-size: var(--nn-navigation-size); line-height: 1; color: var(--nn-secondary-text); }
+.nn-navigation { display: flex; gap: var(--nn-navigation-gap); align-items: baseline; white-space: nowrap; }
+.nn-nav-entry { display: inline-flex; align-items: baseline; gap: var(--nn-navigation-gap); }
+.nn-navigation a, .nn-navigation span.nn-nav-label { border: 0; color: inherit; text-decoration: none; }
+.nn-navigation .is-active { color: var(--nn-gold); font-weight: 700; }
+.nn-navigation [data-label] { display: inline-grid; }
+.nn-navigation [data-label]::after { content: attr(data-label); font-weight: 700; height: 0; visibility: hidden; }
+.nn-navigation a:focus-visible { outline: var(--nn-focus-rule-width) solid var(--nn-gold); outline-offset: var(--nn-focus-offset); }
+.nn-page-number { font-size: var(--nn-page-number-size); font-variant-numeric: tabular-nums; }
+/* Keep Slidev's hover toolbar above the academic section links. */
+#slide-container:has(.nn-slide) > .absolute.bottom-0.left-0 {
+  bottom: calc((var(--nn-footer-height) + var(--nn-footer-bottom) + var(--nn-toolbar-clearance)) * var(--slidev-slide-scale, 1));
+}

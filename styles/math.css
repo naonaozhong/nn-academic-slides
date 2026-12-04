@@ -1,0 +1,19 @@
+.nn-math-page {
+  height: 100%;
+  min-height: 0;
+  font-size: var(--nn-math-body-size);
+  --nn-paragraph-gap: var(--nn-math-paragraph-gap);
+}
+.nn-math-page.has-geometry { display: grid; grid-template-columns: 1fr 1fr; gap: var(--nn-results-column-gap); }
+.nn-math-page > * { min-width: 0; min-height: 0; }
+.nn-math-page .nn-prose { font-size: inherit; line-height: var(--nn-math-line-height); }
+.nn-math-page .nn-prose h2 { font-size: var(--nn-subtitle-compact-size); margin-bottom: var(--nn-math-heading-gap); }
+.nn-math-page .katex { font-size: 1em; }
+.nn-math-page .katex-display { margin: var(--nn-math-equation-gap) 0; font-size: var(--nn-math-display-size); }
+.nn-equation-block { display: flex; align-items: center; gap: var(--nn-column-gap); min-width: 0; }
+.nn-equation-content { flex: 1; min-width: 0; }
+.nn-equation-block.is-emphasized { color: var(--nn-statement-blue); }
+.nn-equation-number { color: var(--nn-black); font-size: var(--nn-math-number-size); }
+.nn-math-figure { display: flex; align-items: center; min-width: 0; }
+.nn-math-page .nn-definition { margin: var(--nn-math-definition-gap) 0; }
+.nn-math-note { color: var(--nn-secondary-text); font-size: var(--nn-math-note-size); line-height: 1.3; }

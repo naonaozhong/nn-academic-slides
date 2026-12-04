@@ -1,0 +1,38 @@
+[
+  {
+    "id": "churchland2012",
+    "authors": "Churchland, M. M., et al.",
+    "year": 2012,
+    "title": "Neural population dynamics during reaching.",
+    "journal": "Nature",
+    "details": "487, 51–56",
+    "href": "https://doi.org/10.1038/nature11129"
+  },
+  {
+    "id": "jazayeri2017",
+    "authors": "Jazayeri, M., & Afraz, A.",
+    "year": 2017,
+    "title": "Navigating the Neural Space in Search of the Neural Code.",
+    "journal": "Neuron",
+    "details": "93(5), 1003–1014",
+    "href": "https://doi.org/10.1016/j.neuron.2017.02.019"
+  },
+  {
+    "id": "cunningham2014",
+    "authors": "Cunningham, J. P., & Yu, B. M.",
+    "year": 2014,
+    "title": "Dimensionality reduction for large-scale neural recordings.",
+    "journal": "Nature Neuroscience",
+    "details": "17, 1500–1509",
+    "href": "https://doi.org/10.1038/nn.3776"
+  },
+  {
+    "id": "kobak2016",
+    "authors": "Kobak, D., et al.",
+    "year": 2016,
+    "title": "Demixed principal component analysis of neural population data.",
+    "journal": "eLife",
+    "details": "5, e10989",
+    "href": "https://doi.org/10.7554/eLife.10989"
+  }
+]

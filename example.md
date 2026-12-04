@@ -1,81 +1,221 @@
 ---
 theme: ./
-background: https://cover.sli.dev
+title: From Observations to a Testable Model
+layout: nn-cover
+titleLines: [From Observations, to a Testable Model]
+researchIdentity: Scientific Modeling
+subtitle: A small, editable demonstration of nn Academic
+presenter: Example Researcher
+affiliation: Example University
+event: Research Discussion
+date: December 2026
+sections:
+  - id: motivation
+    title: Motivation
+    description: Define the scientific question and observables
+    question: How can a small model explain a structured observation?
+  - id: methods
+    title: Methods
+    description: State assumptions and derive a prediction
+    question: Which assumptions make a low-dimensional model testable?
+  - id: results
+    title: Results
+    description: Compare predictions and identify their limits
+    question: What does the model capture, and what remains unexplained?
+transition: none
+drawings:
+  enabled: false
 ---
 
-# Slidev Theme Starter
+<script setup>
+import coverSurface from './examples/assets/cover-surface.svg'
+</script>
 
-Presentation slides for developers
+::hero::
 
-<div class="pt-12">
-  <span @click="$slidev.nav.next" class="px-2 py-1 rounded cursor-pointer" flex="~ justify-center items-center gap-2" hover="bg-white bg-opacity-10">
-    Press Space for next page <div class="i-carbon:arrow-right inline-block"/>
-  </span>
+<img :src="coverSurface" alt="Analytic wireframe surface and a gold trajectory; conceptual illustration, not measured data." />
+
+---
+layout: nn-outline
+title: Outline
+showDescription: true
+---
+
+---
+layout: nn-text
+title: A Focused Scientific Question
+section: motivation
+---
+
+## Separate observations, assumptions, and evidence
+
+A compact model can describe a structured signal without explaining every source of variability.
+
+<KeyStatement>Which features should a scientific model explain?</KeyStatement>
+
+Use <span class="nn-emphasis">explicit observables</span>, defined units, and testable predictions. A useful related perspective is dimensionality reduction of neural recordings. <Citation href="https://doi.org/10.1038/nn.3776">(Cunningham &amp; Yu, 2014)</Citation>
+
+---
+layout: nn-text-figure
+title: Observations and Representations
+section: motivation
+textRatio: 52
+divider: true
+---
+
+<script setup>
+import { toyFigure } from './examples/figures'
+</script>
+
+## A constructed example
+
+The response is a known sinusoid plus a prescribed perturbation. The circular phase portrait shows the unperturbed two-channel model.
+
+- Blue curves show analytic coordinates.
+- Gold marks the initial point.
+- These are <span class="nn-emphasis">synthetic illustrations</span>, not experimental evidence.
+
+<DefinitionBlock>
+
+**Representation:** a chosen coordinate system for describing the observable variables.
+
+</DefinitionBlock>
+
+::figure::
+
+<ScientificFigure :src="toyFigure('phase')" alt="Unperturbed phase portrait with channel 1 equal to cos(t), channel 2 equal to sin(t)." kind="schematic" caption="The unperturbed two-channel model." source="Unit circle, not a fitted neural manifold." />
+
+---
+layout: nn-outline
+title: Outline
+activeSection: methods
+showQuestion: true
+---
+
+---
+layout: nn-equation
+title: State the Model Before Interpreting It
+section: methods
+---
+
+## A one-coordinate model with explicit residual variability
+
+For $t\in[0,2\pi]$, define the observed response and the model prediction as
+
+$$
+y(t)=\sin t+0.15\sin(5t),\qquad \hat y(t)=\sin t.
+$$
+
+<EquationBlock emphasized number="1">
+
+$$
+e(t)=y(t)-\hat y(t)=0.15\sin(5t).
+$$
+
+</EquationBlock>
+
+The residual is prescribed by construction. Its amplitude is 0.15 in arbitrary units; this is not an estimated uncertainty or a standard error.
+
+---
+layout: nn-outline
+title: Outline
+activeSection: results
+showQuestion: true
+---
+
+---
+layout: nn-results
+title: Compare the Response and Its Residual
+section: results
+panelLayout: pair
+---
+
+<script setup>
+import { toyFigure } from './examples/figures'
+</script>
+
+- The dominant sinusoid captures the slow component.
+- A faster component remains in the residual.
+- The residual is known from the generating equation.
+
+<KeyTakeaway>This construction illustrates model checking; a real model needs independent validation.</KeyTakeaway>
+
+::statement::
+
+## Describe what is captured and what remains unexplained.
+
+::figures::
+
+<FigurePanel label="a" title="Constructed response" :src="toyFigure('response')" alt="One cycle of sin(t) plus 0.15 sin(5t)." />
+<FigurePanel label="b" title="Prescribed residual" :src="toyFigure('residual')" alt="Residual 0.15 sin(5t), on the same vertical scale as the response." />
+
+::caption::
+
+<FigureCaption number="1" kind="synthetic" source="Equations on the previous modeling page.">(a) Response in arbitrary units. (b) Residual on the same scale. No error band or experimental uncertainty is implied.</FigureCaption>
+
+---
+layout: nn-results
+title: A Framework for Scientific Evaluation
+section: results
+fullWidth: true
+panelLayout: vertical
+---
+
+<script setup>
+import ResearchDiagram from './examples/ResearchDiagram.vue'
+</script>
+
+::statement::
+
+## Give each arrow a scientific meaning.
+
+::figures::
+
+<div style="display: flex; flex-direction: column; justify-content: center; gap: 30px">
+<SubsectionHeading>Analysis Workflow</SubsectionHeading>
+<ResearchDiagram />
 </div>
 
----
+::caption::
 
-# What is Slidev?
-
-Slidev is a slide maker and presentation tool designed for developers. It includes the following features:
-
-- 📝 **Text-based** - focus on your content with Markdown, then style it later
-- 🎨 **Themable** - themes can be shared and reused as npm packages
-- 🧑‍💻 **Developer Friendly** - code highlighting, live coding with autocompletion
-- 🤹 **Interactive** - embed Vue components to enhance your expressions
-- 🎥 **Recording** - built-in recording and camera view
-- 📤 **Portable** - export to PDF, PPTX, PNGs, or even a hostable SPA
-- 🛠 **Hackable** - virtually anything that's possible on a webpage is possible in Slidev
-
-<br>
-<br>
-
-Read more about [Why Slidev?](https://sli.dev/guide/why)
+<FigureCaption kind="proposed">Arrows indicate successive analysis steps. They do not establish causal relationships between scientific variables.</FigureCaption>
 
 ---
-
-# Navigation
-
-Hover on the bottom-left corner to see the navigation's controls panel
-
-## Keyboard Shortcuts
-
-|     |     |
-| --- | --- |
-| <kbd>space</kbd> / <kbd>tab</kbd> / <kbd>right</kbd> | next animation or slide |
-| <kbd>left</kbd>  / <kbd>shift</kbd><kbd>space</kbd> | previous animation or slide |
-| <kbd>up</kbd> | previous slide |
-| <kbd>down</kbd> | next slide |
-
----
-layout: image-right
-image: https://cover.sli.dev
+layout: nn-closing
+title: Conclusion & Key References
 ---
 
-# Code
+<script setup>
+import references from './examples/references.json'
+import ResearchDiagram from './examples/ResearchDiagram.vue'
+</script>
 
-Use code snippets and get the highlighting directly!
+<ResearchDiagram summary />
 
-```ts
-interface User {
-  id: number
-  firstName: string
-  lastName: string
-  role: string
-}
+::references::
 
-function updateUser(id: number, update: Partial<User>) {
-  const user = getUser(id)
-  const newUser = { ...user, ...update }
-  saveUser(id, newUser)
-}
-```
+<ReferenceList :references="references" />
+
+::conclusion::
+
+<ConclusionBlock label="Perspective">Define observables, state assumptions, and test predictions. An illustrative construction motivates an analysis; independent data establish its practical value.</ConclusionBlock>
 
 ---
-layout: center
-class: "text-center"
+layout: nn-acknowledgements
+title: Acknowledgements
+acknowledgements:
+  labName: Example Research Group
+  description: A small team and its collaborators
+  notice: Illustrative people and institutions only; no actual collaboration or funding is claimed.
+  featured: { name: Example Advisor, role: Principal Investigator }
+  members:
+    - { name: Researcher A, contribution: Analysis }
+    - { name: Researcher B, contribution: Modeling }
+    - { name: Researcher C, contribution: Visualization }
+  collaborators:
+    - institution: Example Institute A
+      people:
+        - { name: Collaborator A, contribution: Theory }
+        - { name: Collaborator B, contribution: Methods }
+  funding: []
 ---
-
-# Learn More
-
-[Documentation](https://sli.dev) / [GitHub Repo](https://github.com/slidevjs/slidev)

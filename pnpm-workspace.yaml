@@ -1,0 +1,3 @@
+# Install the browser explicitly with `pnpm exec playwright install chromium`.
+allowBuilds:
+  playwright-chromium: false
