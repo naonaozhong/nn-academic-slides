@@ -174,3 +174,12 @@ Use a local CSS override for a single-page exception. Change Tokens only when in
 ## Density and visual review
 
 Preserve type hierarchy and whitespace. Split crowded material instead of silently reducing type. Render actual pages and check title scale and breaks, original Logo, background subtlety, gold rules, figure axes and proportions, captions, semantic colors, section highlights and footer consistency. Verify new Chinese content and long titles on the target environment. HTML build, PNG and PDF export are distinct checks; math and page numbers must remain correct when all pages render together.
+
+
+## Mathematical objects, labels, and local notes
+
+When linking a formula to a figure, preserve the identity and role of each object. A readout vector, a coding direction, an axis, and a task label are different quantities. Check directions, right-angle markers, coordinate scales, and label ownership as well as spacing. If a model's coordinates or assumptions change, update its figure, annotations, alt text, and notes together. A periodic angle gives local coordinates on a circle; its linear-span dimension is distinct from its intrinsic dimension and its ambient space.
+
+For Gaussian cue or estimate combinations, state the independence, bias, and variance assumptions. A distribution of estimation error across observations is not automatically a posterior. Keep shared axes and density scales when visually comparing precision. A schematic readout that succeeds algebraically does not identify an implemented biological mechanism.
+
+Page-local explanations can use the existing gray `nn-math-note`, a nearby Citation, or an appropriate FigureCaption. Inspect a requested existing note treatment before reproducing it; a gray citation note and a bordered tip serve different purposes. Keep one-off treatments local. The closing layout's existing `references` and `conclusion` slots can hold a compact reference list with complete metadata and an optional Perspective / Research Vision statement; its default slot accepts an editable summary diagram.

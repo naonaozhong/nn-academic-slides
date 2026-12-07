@@ -10,16 +10,26 @@ The project includes editable slide layouts, scientific figure and equation comp
 
 ### Cover
 
-![Cover slide with serif typography and a scientific wireframe illustration](https://raw.githubusercontent.com/naonaozhong/nn-academic-slides/main/docs/previews/cover.png)
+![Academic cover layout](docs/previews/neural-cover.png)
 
-### Mathematics
+### Section transition
 
-![Mathematical modeling slide with editable equations and semantic emphasis](https://raw.githubusercontent.com/naonaozhong/nn-academic-slides/main/docs/previews/mathematics.png)
+![Question-driven section divider](docs/previews/neural-section-question.png)
 
-### Scientific Results
+### Equations and figures
 
-![Scientific results slide with aligned figure panels, captions, and a key takeaway](https://raw.githubusercontent.com/naonaozhong/nn-academic-slides/main/docs/previews/results.png)
+![Mathematical explanation with a scientific illustration](docs/previews/neural-dimensionality.png)
 
-### Summary and References
+### Mathematical annotations
 
-![Closing slide with key references and a scientific summary diagram](https://raw.githubusercontent.com/naonaozhong/nn-academic-slides/main/docs/previews/summary.png)
+![Editable equations paired with a vector diagram](docs/previews/neural-selective-readout.png)
+
+### Scientific illustrations
+
+![Text and scientific illustration layout](docs/previews/neural-motor-preparation.png)
+
+### References and takeaway
+
+![Closing layout with references and a summary diagram](docs/previews/neural-closing.png)
+
+Preview figures are illustrative, not experimental results. The cover uses an AI-generated conceptual image.

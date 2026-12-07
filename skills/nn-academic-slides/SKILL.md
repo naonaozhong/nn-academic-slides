@@ -35,10 +35,28 @@ State assumptions before derivations. Use `$ ... $` and `$$ ... $$`, with blank 
 
 Adjust a specific page with local CSS. Use the actual Token names for presentation-wide changes. Preserve the serif hierarchy, original Logo, subtle background and semantic colors. Split crowded content before reducing type. People and grants in the example are fictional visual samples; replace them only with supplied or confirmed relationships.
 
-## Render and deliver
+## Choose the validation scope
 
-Check Node and pnpm availability, install declared dependencies, and install Chromium when needed. Use the USAGE.md commands appropriate to a theme checkout or consumer presentation. Run HTML build, render PNG and export PDF; the generic browser checker can be run against the new deck and discovers pages without fixed titles or page numbers.
+For a local revision, inspect the affected layouts, components and pages. Render and review only the changed pages and any pages that share the changed component. Do not rebuild or export the whole deck on every edit. Deleting a slide or changing notes may need only source, reference and navigation checks. User instructions can narrow or expand validation.
 
-Inspect the rendered slides, especially long titles, math, scientific labels, figure proportions, references, page-local navigation, missing metadata, Chinese fallback fonts and portrait cropping. Compare against supplied references when present. If pixels need adjustment, change the relevant local style or shared Token and rerender the affected output. Slidev PNG export clears its target directory, so use a separate directory for partial exports.
+Run a full build or full export when creating the initial deliverable, when the user requests final materials, or when shared-theme changes actually require broader validation. Check the consuming presentation's package scripts and working directory before running commands; the theme root may point at a different demo.
 
-Deliver editable source and the requested export artifacts, note scientific placeholders and material limitations, and report what was actually validated. Do not claim an independent experiment, completed fit or external installation merely because a diagram or build exists.
+Use a live browser preview for targeted checks; selected PNG export is another option. Slidev PNG export can clear its target directory, so partial exports must use an isolated temporary directory. If an exporter fails, a screenshot of the correct slide in the live preview can check layout; it does not prove that PDF export is correct.
+
+## Review the scientific communication
+
+Inspect rendered line breaks, figure proportions, labels, references, mathematical delimiters and page-local navigation. Check that axis labels, vectors, arrows and task colors refer to their intended objects, not merely that text boxes avoid overlap. Keep Vue-slot mathematics on separate lines with blank lines around it.
+
+When rewriting a research talk, give each slide a question or claim and choose examples that support it. A mathematical illustration does not establish a biological mechanism. Keep notation consistent for stimuli, recorded activity, chosen representations, latent variables and outputs; respect the author's convention rather than imposing this example's symbols universally. When a model changes dimension or assumptions, update dependent figures, spectra, notes and references as well.
+
+For more detailed guidance from a real production case, read [Real production lessons](references/real-production-lessons.md) when iterating on academic content, figures, scientific qualifications or the research-vision ending.
+
+## Manage artifacts and final delivery
+
+Keep one editable entry point per presentation. Separate source assets, disposable review files and formal exports. Reuse version control for source history; do not make a complete deck copy for every minor edit.
+
+Within task-owned artifact directories, default to retaining at most the current and immediately previous version. After a new version has passed its intended checks, remove older versions and superseded previews. Temporary review files may be retained until the next successful revision for comparison, then removed; if the user requests immediate cleanup or current-only retention, follow that preference. Never apply artifact cleanup to user source material or unrelated files. Do not delete the last valid deliverable before its replacement passes checks.
+
+For final delivery, export only the requested formats. Inspect the actual PDF for the expected page count, blank or error-placeholder pages, and representative rendered pages; a successful CLI message alone is insufficient. Base showcase previews on the same verified final artifact and record which source revision they represent. If editing resumes without another full export, make clear that formal exports are older than the editable source.
+
+Deliver editable source and requested artifacts, state scientific placeholders and validation limits, and clean temporary files. Report what was actually checked. Do not claim a complete experiment, fit, full browser audit, repository publication or external installation without having done it.
